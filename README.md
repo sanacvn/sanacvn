@@ -1,6 +1,6 @@
 ## hi, I'm caven
 
-#standing firm against the waves..
+#aku AMD
 
 <a href="https://www.credly.com/badges/6698d8b9-0381-4307-b152-b70c680629f8/public_url">
   <img src="./amd-rocm-certified-associate.png" width="150" alt="Credly Badge" />
