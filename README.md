@@ -1,5 +1,3 @@
-## hi, I'm caven
-
 <h1 align="center">Hi 👋, I'm Sana</h1>
 <h3 align="center">A passionate AI Engineer</h3>
 
